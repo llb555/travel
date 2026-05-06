@@ -1,0 +1,11 @@
+com\prj\controller\AdminController.class
+com\prj\service\AdminService.class
+com\prj\common\CorsConfig.class
+com\prj\mapper\AdminMapper.class
+com\prj\SpringbootApplication.class
+com\prj\common\Result.class
+com\prj\controller\WebController.class
+com\prj\exception\CustomerException.class
+com\prj\config\MyBatisConfig.class
+com\prj\exception\GlobalExceptionHandler.class
+com\prj\entity\Admin.class
